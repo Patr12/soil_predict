@@ -1,4 +1,3 @@
-Hapa nimekuandalia **README.md** ya kitaalamu na yenye maelezo sahihi kwa project yako ya **Rhea Soil Nutrient Prediction**, ikijumuisha setup, API, frontend na usage. Unaweza ku-copy & paste moja kwa moja:
 
 ---
 
@@ -69,8 +68,8 @@ pip install -r requirements.txt
 1. Clone project:
 
 ```bash
-git clone <your-repo-url>
-cd rhea_soil
+git clone https://github.com/Patr12/soil_predict.git
+cd soil_predict
 ```
 
 2. Activate virtual environment:
