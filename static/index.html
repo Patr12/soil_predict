@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rhea Soil Nutrient Prediction</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>Rhea Soil Nutrient Prediction</h1>
+    <p>Predict extractable soil nutrients from location and depth</p>
+  </header>
+
+  <main>
+    <section class="card input-card">
+      <h2>Location</h2>
+      <form id="predict-form">
+        <div class="field">
+          <label for="lat">Latitude</label>
+          <input type="number" id="lat" name="latitude" step="any" placeholder="-1.292" required>
+        </div>
+        <div class="field">
+          <label for="lon">Longitude</label>
+          <input type="number" id="lon" name="longitude" step="any" placeholder="36.821" required>
+        </div>
+        <div class="field">
+          <label for="depth">Depth (cm)</label>
+          <input type="number" id="depth" name="depth" step="any" placeholder="0–30" value="15">
+        </div>
+        <div class="field">
+          <label for="date">Sample Date</label>
+          <input type="date" id="date" name="date">
+        </div>
+        <button type="submit" id="btn-predict">Predict Nutrients</button>
+      </form>
+    </section>
+
+    <section class="card results-card" id="results-section" aria-hidden="true">
+      <h2>Predicted Nutrients</h2>
+      <div id="results-grid"></div>
+    </section>
+
+    <section class="card status-card">
+      <h2>Model Status</h2>
+      <p id="status-msg">Checking...</p>
+      <button id="btn-submit" disabled>Create submission CSV</button>
+      <p id="submit-msg"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Zindi Rhea Soil Nutrient Prediction Challenge</p>
+  </footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

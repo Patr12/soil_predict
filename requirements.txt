@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+lightgbm
+earthengine-api
+rasterio
+pyproj
+tqdm
+fastapi
+uvicorn[standard]
+
